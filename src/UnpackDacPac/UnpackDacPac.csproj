@@ -20,7 +20,7 @@
     <PackageReference Include="Cake.Common" Version="7.0.0" />
     <!-- Implicit Outdated Microsoft.SqlServer.DacFx -->
       <PackageReference Include="System.IO.Packaging" Version="10.0.16" Condition="'$(TargetFramework)' != 'net11.0'" />
-      <PackageReference Include="System.IO.Packaging" Version="11.0.0" Condition="'$(TargetFramework)' == 'net11.0'" />
+      <PackageReference Include="System.IO.Packaging" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
     <!-- Implicit Outdated Microsoft.SqlServer.DacFx -->
   </ItemGroup>
 
@@ -46,7 +46,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
